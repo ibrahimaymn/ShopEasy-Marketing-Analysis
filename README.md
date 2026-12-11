@@ -9,16 +9,26 @@
 ![Data Model](http://github.com/ibrahimaymn/ShopEasy-Marketing-Analysis/blob/main/Dashboard%20Screenshots/Data%20Model.jpg?raw=True)
 
 ## Key Insights
-- *Customer Satisfaction Issue:* Average rating is 3.69, with 71.31% positive sentiment. Negative reviews are driven mainly by logistics (delivery delays, damaged products), not marketing.
-- *Engagement Opportunity:* Content types perform almost the same. Blog, social media and video get 142K, 139K and 134K likes, and blog and social media each get 611K clicks.
-- *Conversion Bottleneck:* The biggest drop-off happens right before checkout. Of 1.42K product page visits, only 0.77K reach checkout. Overall conversion rate is 9.57%.
-- *Growth Opportunity:* Germany (11.82%) and the Netherlands (11.48%) have the highest conversion rates, above the overall 9.57%, which makes them a clear opportunity for rapid growth.
+
+### Conversion is not the problem. It sits above the market average, and the loss is concentrated in two places: before the checkout and inside it.
+
+- *Customer Satisfaction:* Average rating is 3.69 with 71.31% positive sentiment. Negative reviews are driven mainly by logistics (delivery delays, damaged products), not by marketing or product quality.
+- *Conversion:* Overall conversion is 9.57%, above the 2-3% e-commerce average. Of 1.42K product page visits, 0.77K reach checkout, which is 42% of the total drop; and 74% of those who reach checkout do not complete the order.
+- *Engagement:* Content types perform almost the same. Blog, social media and video get 142K, 139K and 134K likes, and blog and social media each get 611K clicks, so content format is not the lever.
+- *Growth:* Germany (11.82%) and the Netherlands (11.48%) convert above the 9.57% average, which makes them the clearest markets for growth.
 
 ## Recommendations
-- *For the Customer Satisfaction Issue:* Review and improve the entire logistics process, focusing on shipping carriers and product packaging to reduce delays and prevent damage.
-- *For the Engagement Opportunity:* Since content performance is flat, launch an A/B testing initiative to experiment with new content formats and find what resonates with the audience.
-- *For the Conversion Bottleneck:* Simplify the checkout process by reducing steps and showing all costs, like shipping and taxes, upfront to reduce last-minute drop-offs.
-- *For the Growth Opportunity:* Reallocate marketing budget and increase targeted campaigns in Germany and the Netherlands to accelerate growth and maximize return on investment.
+
+- *Customer Satisfaction:* Review the logistics process, focusing on shipping carriers and packaging, to reduce delays and damage.
+- *Conversion, before checkout:* Put shipping cost, delivery time and return policy on the product page itself, since 42% of the loss happens there.
+- *Conversion, inside checkout:* Reduce the steps, allow guest checkout, and show the full total before the last step; 74% of the people who get there do not finish.
+- *Engagement:* Content performance is flat, so run an A/B test on new formats rather than adding more of the same.
+- *Growth:* Move budget to Germany and the Netherlands, after checking delivery times in those markets, since logistics is what the reviews complain about.
+
+## Limitations
+
+- The dataset is generated, not real store data.
+- There is no marketing cost column, so ROI and CPA cannot be calculated.
 
 ## Workflow SQL -> Python -> Power BI
 
